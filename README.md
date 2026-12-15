@@ -15,7 +15,7 @@ engineering and game development.
 
 ## Live Demo
 
-[![Play on itch.io](https://img.shields.io/badge/PLAY_ON-ITCH.IO-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white)]([YOUR_ITCH_IO_URL](https://daniel4275.itch.io/symfonia-mistrzow-game))
+[![Play on itch.io](https://img.shields.io/badge/PLAY_ON-ITCH.IO-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white)](https://daniel4275.itch.io/symfonia-mistrzow-game)
 
 The game is available as a WebGL build and can be played directly 
 in a web browser without installation.
