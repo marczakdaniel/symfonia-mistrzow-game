@@ -72,7 +72,8 @@ and support future extensibility.
 
 ### Architecture Diagram
 
-TODO
+<img width="1300" height="922" alt="ViewModel" src="https://github.com/user-attachments/assets/dd162d8d-8a5c-4eb3-adb9-59f66e02a2d5" />
+
 
 ### Presentation Layer
 
