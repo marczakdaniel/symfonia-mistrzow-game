@@ -54,7 +54,12 @@ music education.
 
 ## Screenshots
 
-TODO
+<img width="1183" height="664" alt="boardWindow" src="https://github.com/user-attachments/assets/d5492fda-f7ec-4814-b59e-0462a5ee08ca" />
+
+<img width="1185" height="662" alt="concertWindow" src="https://github.com/user-attachments/assets/6fefcc4b-120f-436c-88b8-61a4f9b0646f" />
+
+<img width="1181" height="664" alt="cardPurchaseWindow" src="https://github.com/user-attachments/assets/59c52e22-7a0a-4ea0-ac22-bd4089577fce" />
+
 
 ## Software Architecture
 
